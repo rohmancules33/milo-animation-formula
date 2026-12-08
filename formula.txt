@@ -1,0 +1,6 @@
+MILO COPY-PASTE FORMULA — fill the slots, lock the rest.
+PROMPT TEMPLATE: "Pixar 3D, Milo [small orange tabby, green eyes, white chest patch, blue knit scarf, white tail tip], seed 42, ref milo_ref.png, [ACTION], [CAMERA], warm amber light, teal rainy street, 9:16 1080p 24fps, Runway motion 0.3."
+FILLED: S1 ACTION walks in drizzle, lantern unlit / CAMERA slow push-in. S2 ACTION lantern glows gold, rain turns to sparkles / CAMERA slow tilt up. S3 ACTION shares light under one umbrella / CAMERA close-up.
+NEVER CHANGE: seed 42, ref, scarf, eyes, voice, music. Last frame N = first frame N+1.
+SOUND TEMPLATE: rain -18dB + lantern hum 220Hz -24dB + piano 72BPM one track, duck -6dB + ElevenLabs Warm Cat voice, same ID every scene.
+WORKFLOW: Midjourney stills → Runway Gen-4 → ElevenLabs → Suno → CapCut. After each scene check 5 features vs sheet; 2+ drift = re-roll scene only.
